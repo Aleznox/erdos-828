@@ -56,5 +56,5 @@ completeness to 10^7 with an independent Python sieve. Completeness to
 
 ## Authorship
 
-Prepared by Aleznox with AI assistance (Claude, Anthropic), declared
+Prepared by Aleznox with AI assistance (Muse, Meta), declared
 as such. Code under MIT license (see LICENSE).
